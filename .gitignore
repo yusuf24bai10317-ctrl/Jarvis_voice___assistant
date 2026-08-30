@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jarvis runtime files (not part of the source)
+jarvis_log.txt
+
+# Environment / secrets (if you add any later)
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
